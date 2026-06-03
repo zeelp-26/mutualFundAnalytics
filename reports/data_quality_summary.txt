@@ -1,0 +1,8 @@
+Data Quality Summary
+
+Loaded all 10 datasets successfully.
+Fund Master contains 40 AMFI codes.
+NAV History contains 40 AMFI codes.
+Missing AMFI codes: 0.
+All fund schemes have NAV data.
+No major data quality issues observed.
